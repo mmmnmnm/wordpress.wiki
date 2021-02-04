@@ -1,0 +1,1 @@
+* For colored terminal see tutorial [here](https://vitux.com/how-to-customize-ubuntu-bash-prompt/)
