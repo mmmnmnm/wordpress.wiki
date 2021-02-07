@@ -1,3 +1,5 @@
+* **Update Docker on your machine (local too)!**
+   * Otherwise you may bump into unexpected and mysterious errors such as "curl (6) cannot resolve host" which will result in failing plugin updates (basically no Internet connection for the Wordpress container) 
 * **If you cannot install a plugin (an FTP login etc. window pops up instead of installing)**
    * Log in to the wordpress container and make sure that the `wp-content` folder has `www-data:www-data` ownership (instead of `root:root`)
 * **If you're importing a database with non-default prefix**
